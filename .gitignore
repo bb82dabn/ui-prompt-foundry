@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-mcp/
+*.tsbuildinfo
+
+# local environment
+.env
+.env.*
+!.env.example
+
+# tooling / OS
+.vite/
+coverage/
+*.log
+.DS_Store

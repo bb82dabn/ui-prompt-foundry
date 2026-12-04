@@ -1,0 +1,522 @@
+{
+  "restaurant": [
+    {
+      "path": "/seed-images/restaurant/u-01-dining-room-interior.jpg",
+      "title": "Dining room interior",
+      "source": "https://unsplash.com/photos/1517248135467-4c7edcad34c4",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/restaurant/u-02-fresh-plated-dish.jpg",
+      "title": "Fresh plated dish",
+      "source": "https://unsplash.com/photos/1546069901-ba9599a7e63c",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/restaurant/u-03-restaurant-table-setting.jpg",
+      "title": "Restaurant table setting",
+      "source": "https://unsplash.com/photos/1555396273-367ea4eb4db5",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "real-estate": [
+    {
+      "path": "/seed-images/real-estate/u-01-modern-house-exterior.jpg",
+      "title": "Modern house exterior",
+      "source": "https://unsplash.com/photos/1600585154340-be6161a56a0c",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/real-estate/u-02-bright-home-interior.jpg",
+      "title": "Bright home interior",
+      "source": "https://unsplash.com/photos/1600585154526-990dced4db0d",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/real-estate/u-03-apartment-living-room.jpg",
+      "title": "Apartment living room",
+      "source": "https://unsplash.com/photos/1560448204-e02f11c3d0e2",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "hotel": [
+    {
+      "path": "/seed-images/hotel/u-01-resort-pool-and-hotel.jpg",
+      "title": "Resort pool and hotel",
+      "source": "https://unsplash.com/photos/1566073771259-6a8506099945",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/hotel/u-02-hotel-bedroom-suite.jpg",
+      "title": "Hotel bedroom suite",
+      "source": "https://unsplash.com/photos/1582719478250-c89cae4dc85b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/hotel/u-03-hotel-lounge-interior.jpg",
+      "title": "Hotel lounge interior",
+      "source": "https://unsplash.com/photos/1578683010236-d716f9a3f461",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "spa": [
+    {
+      "path": "/seed-images/spa/u-01-spa-treatment-setup.jpg",
+      "title": "Spa treatment setup",
+      "source": "https://unsplash.com/photos/1544161515-4ab6ce6db874",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/spa/u-02-wellness-massage-room.jpg",
+      "title": "Wellness massage room",
+      "source": "https://unsplash.com/photos/1600334129128-685c5582fd35",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/spa/u-03-serene-wellness-products.jpg",
+      "title": "Serene wellness products",
+      "source": "https://unsplash.com/photos/1519823551278-64ac92734fb1",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "medical": [
+    {
+      "path": "/seed-images/medical/u-01-healthcare-consultation.jpg",
+      "title": "Healthcare consultation",
+      "source": "https://unsplash.com/photos/1576091160550-2173dba999ef",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/medical/u-02-medical-care-workspace.jpg",
+      "title": "Medical care workspace",
+      "source": "https://unsplash.com/photos/1584515933487-779824d29309",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/medical/u-03-clinic-corridor.jpg",
+      "title": "Clinic corridor",
+      "source": "https://unsplash.com/photos/1532938911079-1b06ac7ceec7",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "portfolio": [
+    {
+      "path": "/seed-images/portfolio/u-01-colorful-design-wall.jpg",
+      "title": "Colorful design wall",
+      "source": "https://unsplash.com/photos/1518005020951-eccb494ad742",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/portfolio/u-02-creative-studio-desk.jpg",
+      "title": "Creative studio desk",
+      "source": "https://unsplash.com/photos/1497366754035-f200968a6e72",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/portfolio/u-03-laptop-creative-workspace.jpg",
+      "title": "Laptop creative workspace",
+      "source": "https://unsplash.com/photos/1516321318423-f06f85e504b3",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "agency": [
+    {
+      "path": "/seed-images/agency/u-01-team-collaboration.jpg",
+      "title": "Team collaboration",
+      "source": "https://unsplash.com/photos/1552664730-d307ca884978",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/agency/u-02-creative-meeting.jpg",
+      "title": "Creative meeting",
+      "source": "https://unsplash.com/photos/1521737604893-d14cc237f11d",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/agency/u-03-office-brainstorming.jpg",
+      "title": "Office brainstorming",
+      "source": "https://unsplash.com/photos/1556761175-b413da4baf72",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "ecommerce": [
+    {
+      "path": "/seed-images/ecommerce/u-01-fashion-retail-rack.jpg",
+      "title": "Fashion retail rack",
+      "source": "https://unsplash.com/photos/1441986300917-64674bd600d8",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/ecommerce/u-02-sneaker-product.jpg",
+      "title": "Sneaker product",
+      "source": "https://unsplash.com/photos/1542291026-7eec264c27ff",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/ecommerce/u-03-minimal-product-display.jpg",
+      "title": "Minimal product display",
+      "source": "https://unsplash.com/photos/1523275335684-37898b6baf30",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "video": [
+    {
+      "path": "/seed-images/video/u-01-camera-production-setup.jpg",
+      "title": "Camera production setup",
+      "source": "https://unsplash.com/photos/1492691527719-9d1e07e534b4",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/video/u-02-filming-camera-detail.jpg",
+      "title": "Filming camera detail",
+      "source": "https://unsplash.com/photos/1516035069371-29a1b244cc32",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/video/u-03-video-creator-desk.jpg",
+      "title": "Video creator desk",
+      "source": "https://unsplash.com/photos/1524253482453-3fed8d2fe12b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "music": [
+    {
+      "path": "/seed-images/music/u-01-recording-studio-mixer.jpg",
+      "title": "Recording studio mixer",
+      "source": "https://unsplash.com/photos/1511379938547-c1f69419868d",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/music/u-02-concert-lights.jpg",
+      "title": "Concert lights",
+      "source": "https://unsplash.com/photos/1507874457470-272b3c8d8ee2",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/music/u-03-musician-with-guitar.jpg",
+      "title": "Musician with guitar",
+      "source": "https://unsplash.com/photos/1493225457124-a3eb161ffa5f",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "education": [
+    {
+      "path": "/seed-images/education/u-01-classroom-learning.jpg",
+      "title": "Classroom learning",
+      "source": "https://unsplash.com/photos/1503676260728-1c00da094a0b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/education/u-02-students-studying.jpg",
+      "title": "Students studying",
+      "source": "https://unsplash.com/photos/1523240795612-9a054b0db644",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/education/u-03-books-and-learning.jpg",
+      "title": "Books and learning",
+      "source": "https://unsplash.com/photos/1481627834876-b7833e8f5570",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "developer": [
+    {
+      "path": "/seed-images/developer/u-01-code-editor-screen.jpg",
+      "title": "Code editor screen",
+      "source": "https://unsplash.com/photos/1515879218367-8466d910aaa4",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/developer/u-02-developer-laptop-workspace.jpg",
+      "title": "Developer laptop workspace",
+      "source": "https://unsplash.com/photos/1498050108023-c5249f4df085",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/developer/u-03-server-room-racks.jpg",
+      "title": "Server room racks",
+      "source": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "fitness": [
+    {
+      "path": "/seed-images/fitness/u-01-gym-equipment.jpg",
+      "title": "Gym equipment",
+      "source": "https://unsplash.com/photos/1534438327276-14e5300c3a48",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/fitness/u-02-training-movement.jpg",
+      "title": "Training movement",
+      "source": "https://unsplash.com/photos/1518611012118-696072aa579a",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/fitness/u-03-fitness-workout-class.jpg",
+      "title": "Fitness workout class",
+      "source": "https://unsplash.com/photos/1571019613454-1cb2f99b2d8b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "event": [
+    {
+      "path": "/seed-images/event/u-01-conference-audience.jpg",
+      "title": "Conference audience",
+      "source": "https://unsplash.com/photos/1505373877841-8d25f7d46678",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/event/u-02-conference-speaker-stage.jpg",
+      "title": "Conference speaker stage",
+      "source": "https://unsplash.com/photos/1540575467063-178a50c2df87",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/event/u-03-networking-event.jpg",
+      "title": "Networking event",
+      "source": "https://unsplash.com/photos/1511578314322-379afb476865",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "nonprofit": [
+    {
+      "path": "/seed-images/nonprofit/u-01-community-volunteers.jpg",
+      "title": "Community volunteers",
+      "source": "https://unsplash.com/photos/1593113598332-cd288d649433",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/nonprofit/u-02-people-working-together.jpg",
+      "title": "People working together",
+      "source": "https://unsplash.com/photos/1469571486292-0ba58a3f068b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/nonprofit/u-03-community-support.jpg",
+      "title": "Community support",
+      "source": "https://unsplash.com/photos/1488521787991-ed7bbaae773c",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "travel": [
+    {
+      "path": "/seed-images/travel/u-01-beach-destination.jpg",
+      "title": "Beach destination",
+      "source": "https://unsplash.com/photos/1507525428034-b723cf961d3e",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/travel/u-02-mountain-travel-landscape.jpg",
+      "title": "Mountain travel landscape",
+      "source": "https://unsplash.com/photos/1476514525535-07fb3b4ae5f1",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/travel/u-03-city-skyline-travel.jpg",
+      "title": "City skyline travel",
+      "source": "https://unsplash.com/photos/1477959858617-67f85cf4f1df",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "product": [
+    {
+      "path": "/seed-images/product/u-01-minimal-product-setup.jpg",
+      "title": "Minimal product setup",
+      "source": "https://unsplash.com/photos/1523275335684-37898b6baf30",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/product/u-02-mobile-product-device.jpg",
+      "title": "Mobile product device",
+      "source": "https://unsplash.com/photos/1511707171634-5f897ff02aa9",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/product/u-03-smart-device-product.jpg",
+      "title": "Smart device product",
+      "source": "https://unsplash.com/photos/1546868871-7041f2a55e12",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "gaming": [
+    {
+      "path": "/seed-images/gaming/u-01-gaming-setup.jpg",
+      "title": "Gaming setup",
+      "source": "https://unsplash.com/photos/1550745165-9bc0b252726f",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/gaming/u-02-game-controller.jpg",
+      "title": "Game controller",
+      "source": "https://unsplash.com/photos/1511512578047-dfb367046420",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/gaming/u-03-arcade-lights.jpg",
+      "title": "Arcade lights",
+      "source": "https://unsplash.com/photos/1542751371-adc38448a05e",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "retro": [
+    {
+      "path": "/seed-images/retro/u-01-retro-desk-computer-vibe.jpg",
+      "title": "Retro desk computer vibe",
+      "source": "https://unsplash.com/photos/1516321318423-f06f85e504b3",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/retro/u-02-colorful-tech-workspace.jpg",
+      "title": "Colorful tech workspace",
+      "source": "https://unsplash.com/photos/1519389950473-47ba0277781c",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/retro/u-03-vintage-neon-arcade-feel.jpg",
+      "title": "Vintage neon arcade feel",
+      "source": "https://unsplash.com/photos/1526374965328-7f61d4dc18c5",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ],
+  "drawing": [
+    {
+      "path": "/seed-images/drawing/u-01-artist-drawing-tools.jpg",
+      "title": "Artist drawing tools",
+      "source": "https://unsplash.com/photos/1513475382585-d06e58bcb0e0",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/drawing/u-02-sketchbook-process.jpg",
+      "title": "Sketchbook process",
+      "source": "https://unsplash.com/photos/1452860606245-08befc0ff44b",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "path": "/seed-images/drawing/u-03-digital-creative-tablet.jpg",
+      "title": "Digital creative tablet",
+      "source": "https://unsplash.com/photos/1513364776144-60967b0f800f",
+      "author": "Unsplash contributor",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ]
+}

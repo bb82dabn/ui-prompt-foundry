@@ -1,0 +1,75 @@
+{
+  "name": "ui-prompt-foundry",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Generate high-specificity UI/UX design direction in a visual workbench or through an MCP server.",
+  "license": "MIT",
+  "author": "Brian Bouchard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bb82dabn/ui-prompt-foundry.git"
+  },
+  "homepage": "https://github.com/bb82dabn/ui-prompt-foundry#readme",
+  "bugs": {
+    "url": "https://github.com/bb82dabn/ui-prompt-foundry/issues"
+  },
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "prompt-engineering",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "frontend",
+    "design-system"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "ui-prompt-foundry": "dist-mcp/server.js"
+  },
+  "files": [
+    "dist",
+    "dist-mcp",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:web && npm run build:mcp",
+    "build:web": "tsc -b && vite build",
+    "build:mcp": "esbuild src/mcp/server.ts --bundle --platform=node --target=node22 --format=esm --outfile=dist-mcp/server.js",
+    "start:mcp": "node dist-mcp/server.js",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:mcp": "node scripts/mcp-smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "lucide-react": "^0.460.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "uuid": "^11.0.0",
+    "zod": "^3.24.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.4.20",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
