@@ -1,4 +1,4 @@
-# UI Prompt Foundry
+# UI Prompt Foundry — UI design prompt generator and MCP server
 
 [![CI](https://github.com/bb82dabn/ui-prompt-foundry/actions/workflows/ci.yml/badge.svg)](https://github.com/bb82dabn/ui-prompt-foundry/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
