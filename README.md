@@ -5,9 +5,13 @@
 [![Node](https://img.shields.io/badge/node-%3E%3D22.12-339933.svg)](package.json)
 [![MCP](https://img.shields.io/badge/MCP-compatible-6f42c1.svg)](https://modelcontextprotocol.io)
 
-Generate specific, high-signal UI/UX design direction — from a visual workbench or from an AI agent through the Model Context Protocol (MCP).
+Turn a rough UI idea into a design brief you can reuse in a coding assistant. Choose a screen, layout, density and accessibility requirements in the visual workbench or use the MCP server. Prompt generation runs locally without a model call.
 
-UI Prompt Foundry turns a compact set of design decisions (app category, screen type, visual style, layout, density, accessibility, implementation constraints, and more) into a detailed prompt that tells an implementation agent exactly what to build, what to preserve, and what to avoid. It is deterministic: no model call, no network request, no vendor lock-in.
+[Quick start](#quick-start) · [MCP setup](#mcp-server) · [Docker](#docker) · [Contributing](#contributing)
+
+## Try a design brief
+
+For a broadcast control room, start with a desktop dashboard. Put the on-air status and current track first, keep the queue visible and require keyboard access to playback controls. Generate a brief, then change just the information density and compare the two layouts it describes.
 
 ## Why
 
